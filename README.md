@@ -1,6 +1,6 @@
 # Misiunea Curiozitate · launch edition
 
-Version 1.8.2 · 04-Dec-2026
+Version 1.8.5 · 04-Dec-2026
 
 A free app for curious children aged about 8, to be used together with an adult. The child goes on missions with the little robot **Lumi**. The main language is Romanian; the top bar also offers **English, French and German**.
 
@@ -41,6 +41,20 @@ It is an installable web app (PWA):
 - it installs with an icon on the screen;
 - it works offline after the first visit;
 - it has no accounts, ads or tracking, and all data stays on the device.
+
+## Changes in 1.8.5
+
+- **Phone top bar:** the "☰ Capitole" button is now always on the same row as the language selector. On the Home page, if the star counter does not fit on that row (screens about 360 px wide or narrower), the counter moves to the row below.
+
+## Changes in 1.8.4
+
+- **Language selector** shows the short codes RO, EN, FR and DE instead of the full names.
+- **Star counter** (★ 0/43) appears in the top bar only on the Home page, not in the chapters. The count is still kept and shown again on Home.
+- **Phone top bar:** the "☰ Capitole" button joins the first row when there is room (always inside chapters), so the bar is lower.
+
+## Changes in 1.8.3
+
+- **Phone top bar.** Below 760 px the row of chapter buttons, which scrolled sideways and showed only one and a half buttons, is replaced by a full-width "☰ Capitole" button (translated: Chapters, Chapitres, Kapitel). It opens a panel with all chapters in two columns (buttons at least 44 px high) and the links inside the chapter; it closes after a choice, with Escape, or when the screen becomes wider. The top bar on tablets and computers is unchanged.
 
 ## Changes in 1.8.2
 
@@ -111,4 +125,4 @@ The app is educational material, not a scientifically validated programme, and d
 
 Brand names mentioned belong to their owners and the app is not affiliated with them. These include Apple, Google, YouTube, Spotify, Scratch, Code.org, Minecraft, ChatGPT, Gemini, Copilot and WhatsApp.
 
-Information about apps, ages and rules was checked on 4 November 2026. It is not tracked live and may have changed.
+Information about apps, ages and rules was checked on 4 November 2026; the emergency numbers and some age limits were checked again on 4 December 2026. It is not tracked live and may have changed.
