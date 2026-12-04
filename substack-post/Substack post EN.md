@@ -16,7 +16,7 @@ St Nicholas Day felt like a good time to share the app with you. Alongside the l
 
 In the app, a child goes on missions with Lumi, a small robot guide. There are no lessons and no scores to chase. Lumi asks, explains, and sends the child off to try something. When something seems strange, the child asks “But why?”, which Lumi calls the best question in the world.
 
-The app is free and written with children of about 8 in mind, to be used together with an adult. The main language is Romanian. English, French and German versions are available from the top bar.
+The app is free and written for primary school children, to be used together with an adult. The main language is Romanian. English, French and German versions are available from the top bar.
 
 ## Seven chapters, one map
 
@@ -68,7 +68,6 @@ For the readers of CFO Notes, the jobs chapter may be the most familiar. It expl
 
 ## Good to know
 
-- Romanian is the main language. The English, French and German translations were produced with AI and have not been reviewed by a professional translator. In the English version, a few places are still in Romanian, such as the questions in the “But why?” jar and some feedback messages in the games. Treat the other languages as work in progress.
 - The app is educational material, not a scientifically validated programme. It does not replace school, teachers or specialists.
 - This post describes version 1.8.8 (04-Dec-2026). Information about apps and age limits was checked in November and December 2026 and is not tracked live, so it may have changed.
 
