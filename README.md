@@ -1,6 +1,6 @@
 # Misiunea Curiozitate · launch edition
 
-Version 1.8.5 · 04-Dec-2026
+Version 1.8.8 · 04-Dec-2026
 
 A free app for curious children aged about 8, to be used together with an adult. The child goes on missions with the little robot **Lumi**. The main language is Romanian; the top bar also offers **English, French and German**.
 
@@ -41,6 +41,23 @@ It is an installable web app (PWA):
 - it installs with an icon on the screen;
 - it works offline after the first visit;
 - it has no accounts, ads or tracking, and all data stays on the device.
+
+## Changes in 1.8.8
+
+- **Currency:** in English, French and German the money games show EUR instead of lei (pocket-money jars, piggy bank with a goal, lemonade stand and its quiz). The amounts are unchanged, so prices are small-number "play money".
+- **Thousands separator** follows the language: 2.544 m becomes 2,544 m in English and 2 544 m in French; German keeps 2.544.
+- Chamois (capra neagră) checked: "chamois / Le chamois / die Gämse" is the right translation.
+
+## Changes in 1.8.7
+
+- **After the settings window closes** (Save, Close, Escape, click outside), the app returns to the Home page.
+- **Translations fixed:** "Prelucrare" (Processing / Traitement / Verarbeitung) in chapter 1, four planner activities (homework, reading, family time, cartoons), "An example of training an AI".
+- **Examples follow the selected language:** the web address example uses en./fr./de.wikipedia.org with the matching page (Cat / Chat / Hauskatze); the practice email address becomes grandma@ / mamie@ / oma@example.com; "directly in English / français / Deutsch"; the puppy that speaks the child's language.
+
+## Changes in 1.8.6
+
+- **Install button on the Home page** ("📲 Instalează aplicația"), above the version line. In browsers that allow it (Chrome and Edge on Android and computers) it opens the install window. Where the browser gives no install window (iPhone and iPad Safari, Firefox), it shows short instructions with a link to the full ones in "Pentru părinți". The button is hidden when the app is already installed. Translated into English, French and German.
+- The button in "Pentru părinți" and the Home button now share one install routine.
 
 ## Changes in 1.8.5
 
