@@ -92,7 +92,7 @@ It is an installable web app (PWA):
 | `fonts/` | Bundled fonts (SIL Open Font License 1.1, see `LICENSE-*.txt`) |
 | `.nojekyll` | Tells GitHub Pages to publish the files as they are |
 
-## Publishing on GitHub Pages (needs Chris's approval)
+## Publishing on GitHub Pages
 
 1. Create a **public** repository. On the free plan, Pages works only with public repositories.
 2. Upload **the whole content of this folder** to the repository root, including `icons`, `fonts` and `.nojekyll`.
@@ -107,7 +107,7 @@ Rebuild with `lansare/build_lansare.py`, which writes a new cache name into `sw.
 
 ## Disclaimer (summary)
 
-The app is educational material, not a scientifically validated programme, and does not replace school, teachers or specialists. The bullying activities are discussion prompts. In an emergency call 112; in Romania, children can call Telefonul Copilului, 116 111.
+The app is educational material, not a scientifically validated programme, and does not replace school, teachers or specialists. The bullying activities are discussion prompts. In an emergency call 112; in Romania, children can call Telefonul Copilului, 116 111, and abuse of a child can be reported to the national number 119.
 
 Brand names mentioned belong to their owners and the app is not affiliated with them. These include Apple, Google, YouTube, Spotify, Scratch, Code.org, Minecraft, ChatGPT, Gemini, Copilot and WhatsApp.
 
