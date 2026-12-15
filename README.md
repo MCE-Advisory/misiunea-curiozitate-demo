@@ -98,7 +98,7 @@ It is an installable web app (PWA):
 ## Changes in 1.7.0
 
 - Launch edition with 7 chapters, numbered 1–7.
-- Language switch: Romanian, English, French and German. The translations were made by Claude and **have not been reviewed by a professional translator**.
+- Language switch: Romanian, English, French and German.
 - The notice "📣 Urmează și alte aventuri!".
 - "Finalul părții …" now carries the right number in each chapter.
 - Texts built by the games (hints, messages, the treasure map, family greetings) appear in the chosen language.
